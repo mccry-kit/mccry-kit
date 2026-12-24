@@ -6,7 +6,7 @@ I enjoy turning real customer needs into thoughtful, usable products, combining 
 
 ## Featured project
 
-### EHNI — Golf Tour Companion App
+### Golf Tour Companion App
 
 A privately released iOS and Android personal project for golfers and tour organisers. I led product discovery, designed the mobile experience and built it with React Native, Expo and AI-assisted development.
 
